@@ -25,8 +25,9 @@ export default function ExperienceSection() {
             duration: "Feb 2025 – Present",
             location: "Mumbai, Maharashtra",
             points: [
-                "Developed a Bank Management System using HTML, CSS, JSP, and Servlet, optimizing financial operations and user experience.",
-                "Implemented secure transaction processing and efficient account management, ensuring system reliability."
+                "Built REST APIs and backend services for an enterprise railway management system, optimizing Oracle PL/SQL and SQL queries to reduce execution time by 30%.",
+                "Developed AI-enabled workflows using Python, OpenAI APIs, RAG, LangChain, Pinecone, and pgvector.",
+                "Implemented authentication, authorization, and RBAC, translating business requirements into scalable, production-ready solutions."
             ]
         },
         {
@@ -35,7 +36,7 @@ export default function ExperienceSection() {
             duration: "Aug 2024 – Jan 2025",
             location: "Surat, Gujarat",
             points: [
-                "Developed and maintained scalable backend systems using Django and Flask, significantly reducing data processing time by 50%.",
+                "Developed scalable REST APIs using Django REST Framework, FastAPI, and Flask, alongside RAG pipelines, embeddings, and AI workflows, reducing data processing time by 50%.",
                 "Designed dynamic and responsive user interfaces using React and Next.js, enhancing user engagement and experience.",
                 "Integrated OpenAI APIs into applications to deliver AI-powered solutions, increasing automation and innovation.",
                 "Optimized database interactions with PostgreSQL and MySQL, improving query efficiency and scalability by 30%."

@@ -11,21 +11,21 @@ export default function Footer() {
                 <p>© {currentYear} Gaurav Kaklotar. All rights reserved.</p>
                 <div className="flex gap-6">
                     <motion.a
-                        href="#"
+                        href="https://github.com/gauravKaklotar"
                         whileHover={{ y: -2, color: "#ffffff" }}
                         className="transition-colors"
                     >
                         GitHub
                     </motion.a>
                     <motion.a
-                        href="#"
+                        href="https://www.linkedin.com/in/gaurav-kaklotar-060b41209/"
                         whileHover={{ y: -2, color: "#ffffff" }}
                         className="transition-colors"
                     >
                         LinkedIn
                     </motion.a>
                     <motion.a
-                        href="#"
+                        href="https://x.com/GauravKaklotar5"
                         whileHover={{ y: -2, color: "#ffffff" }}
                         className="transition-colors"
                     >

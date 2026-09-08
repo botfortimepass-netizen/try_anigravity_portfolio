@@ -80,7 +80,7 @@ export default function HeroSection() {
                         </motion.a>
 
                         <motion.a
-                            href="#" // Provide link to resume pdf here if available
+                            href="https://drive.google.com/file/d/1CVDm--MoojKERUUfyS7ui9ZwAkAqumsr/view?usp=sharing" // Provide link to resume pdf here if available
                             whileHover={{ scale: 1.05, borderColor: "rgba(255,255,255,0.3)" }}
                             whileTap={{ scale: 0.95 }}
                             className="px-8 py-4 bg-transparent border border-white/20 text-white font-semibold rounded-full flex items-center gap-2 hover:bg-white/5 transition-colors backdrop-blur-md"

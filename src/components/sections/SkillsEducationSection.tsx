@@ -36,11 +36,15 @@ export default function SkillsEducationSection() {
     ];
 
     const skills = [
-        { category: "Languages", items: ["Python", "JavaScript", "TypeScript", "C# (Basic)"] },
-        { category: "Backend", items: ["Django", "Flask", "FastAPI", "NodeJS", "ExpressJS", ".NET Web API"] },
-        { category: "Frontend", items: ["ReactJS", "Next.js", "Angular", "HTML", "CSS"] },
-        { category: "Databases", items: ["PostgreSQL", "MongoDB", "MySQL"] },
-        { category: "Tools/Other", items: ["Ansible", "WIX Toolset", "Git", "Postman", "OpenAI API"] },
+        { category: "Programming Languages", items: ["Python", "JavaScript", "TypeScript", "SQL"] },
+
+        { category: "Backend Technologies", items: ["Django REST Framework", "Flask", "FastAPI", "Node.js", "Next.js"] },
+
+        { category: "Databases", items: ["PostgreSQL", "MongoDB", "Oracle PL/SQL", "Pinecone", "pgvector"] },
+
+        { category: "AI & Machine Learning", items: ["OpenAI APIs", "Retrieval-Augmented Generation (RAG)", "LangChain", "Embeddings"] },
+
+        { category: "Tools & DevOps", items: ["Git", "Docker", "Postman", "VS Code", "Visual Studio"] },
     ];
 
     const marqueeTextSingle = [...skills.flatMap(s => s.items)];

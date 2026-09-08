@@ -112,8 +112,8 @@ const PROJECTS = [
         tech: ["FastAPI", "Django", "React", "Next.js"],
         date: "Aug 2024",
         description: "Reduced research time by 60% with real-time product lifecycle updates through optimized FastAPI endpoints and web scraping.",
-        link: "#",
-        github: "#",
+        link: "https://github.com/gauravKaklotar",
+        github: "https://github.com/gauravKaklotar",
         image: "https://picsum.photos/seed/uncia/800/600"
     },
     {
@@ -121,8 +121,8 @@ const PROJECTS = [
         tech: ["MERN Stack", "JWT", "React", "NodeJS"],
         date: "Dec 2022",
         description: "A leave management system reducing processing time by 40% with JWT-secured authentication and intuitive dashboards.",
-        link: "#",
-        github: "#",
+        link: "https://github.com/GauravKaklotar/LeaveManagementSystem",
+        github: "https://github.com/GauravKaklotar/LeaveManagementSystem",
         image: "https://picsum.photos/seed/leave/800/600"
     },
     {
@@ -130,8 +130,8 @@ const PROJECTS = [
         tech: ["Next.js", "Tailwind", "PostgreSQL", "Prisma"],
         date: "2023",
         description: "Modern project management tool with real-time collaboration, kanban boards, and AI-powered task prioritization.",
-        link: "#",
-        github: "#",
+        link: "https://github.com/gauravKaklotar",
+        github: "https://github.com/gauravKaklotar",
         image: "https://picsum.photos/seed/taskflow/800/600"
     },
     {
@@ -139,8 +139,8 @@ const PROJECTS = [
         tech: ["React", "TypeScript", "Chart.js", "Firebase"],
         date: "2024",
         description: "Financial dashboard for tracking expenses, investments, and generating predictive budget reports.",
-        link: "#",
-        github: "#",
+        link: "https://github.com/gauravKaklotar",
+        github: "https://github.com/gauravKaklotar",
         image: "https://picsum.photos/seed/findash/800/600"
     }
 ];
